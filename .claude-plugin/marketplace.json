@@ -1,8 +1,7 @@
 {
   "name": "movena",
   "owner": {
-    "name": "Movena",
-    "email": "support@movena.com.au"
+    "name": "Movena"
   },
   "description": "Movena for Claude: connect Claude to your Movena gym account.",
   "plugins": [

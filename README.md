@@ -17,13 +17,8 @@ Your Movena role and location access apply to every request. Claude can read; it
 
 ## Get started
 
-1. Install the plugin from the Claude plugin directory. In Claude Code, you can also run:
-
-   ```
-   /plugin install movena --marketplace prashbn/movena-claude-plugin
-   ```
-2. When Claude first uses Movena, it asks you to connect. Movena opens in your browser.
-3. Sign in to Movena, choose what to share and which locations to include, then approve.
+1. When Claude first uses Movena, it asks you to connect. Movena opens in your browser.
+2. Sign in to Movena, choose what to share and which locations to include, then approve.
 
 ## Your data
 
